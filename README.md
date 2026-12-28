@@ -1,0 +1,7 @@
+# ليدر سبورت | أجهزة وأدوات رياضية، وادي صقرة، عمّان
+
+معاينة الموقع: https://yallarideapp.github.io/leader-sport/
+
+نموذج تصوّري للعرض، وليس الموقع الرسمي للمتجر. الطلبات ولوحة التحكم في هذه المعاينة تُحفظ في متصفحك فقط.
+
+Concept preview, not the official website. Orders and the admin panel in this preview are saved only in your own browser.
